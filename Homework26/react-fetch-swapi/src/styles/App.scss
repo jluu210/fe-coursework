@@ -1,0 +1,90 @@
+:root {
+  font-family: system-ui, Arial, sans-serif;
+  color: #222;
+  background: #f7f8fa;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.app {
+  width: min(100% - 2rem, 48rem);
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 0.75rem;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 6%);
+}
+
+h1 {
+  margin-top: 0;
+}
+
+ul {
+  padding-left: 1.25rem;
+}
+
+li {
+  margin: 0.75rem 0;
+}
+
+.person-link {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #0057b8;
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.person-link:hover {
+  color: #003d80;
+}
+
+.person-link:focus-visible,
+button:focus-visible {
+  outline: 2px solid #0057b8;
+  outline-offset: 3px;
+}
+
+.user-details {
+  margin: 0.75rem 0 1rem;
+  padding: 1rem;
+  border-left: 3px solid #0057b8;
+  background: #f1f6fc;
+}
+
+.user-details h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.2rem;
+}
+
+.user-details button {
+  padding: 0.5rem 0.75rem;
+  border: 0;
+  border-radius: 0.35rem;
+  background: #0057b8;
+  color: white;
+  font: inherit;
+  cursor: pointer;
+}
+
+.user-details button:hover {
+  background: #003d80;
+}
+
+[role="alert"] {
+  color: #a01818;
+}
